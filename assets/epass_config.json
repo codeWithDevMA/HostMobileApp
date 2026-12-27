@@ -1,0 +1,14 @@
+{
+  "host_url": "https://amanda-have-chapel-specials.trycloudflare.com",
+  "package_name": "com.example.static_client_app",
+  "callback_host_models": [
+    "user_alias",
+    "customer",
+    "airport"
+  ],
+  "dashboard_routes": {
+    "user_alias": "/developer/dashboard",
+    "customer": "/customer/dashboard",
+    "airport": "/airport/mode"
+  }
+}
